@@ -1200,7 +1200,7 @@
             <p>Trabalhamos com todo tipo de comida caipira: vaca atolada, joelho de porco, rabada, suã com arroz.</p>
             <p>Consulte sobre outros cardápios mais tradicionais: strogonoff de carne ou frango, feijoada completa, churrasco completo.</p>
             <ul class="contact-details">
-              <li><strong>Atendimento:</strong> São José dos Campos e Região</li>
+              <li><strong>Área de Atendimento:</strong> São José dos Campos e cidades próximas (consulte disponibilidade)</li>
               <li><strong>WhatsApp:</strong> (12)99723-8004</li>
             </ul>
           </div>
@@ -1240,6 +1240,11 @@
                 <option value="Barraca Exclusiva em Condomínio / Escola">Barraca Exclusiva em Condomínio / Escola</option>
                 <option value="Casamento / Confraternização">Casamento / Confraternização</option>
               </select>
+            </div>
+
+            <div class="form-group">
+              <label for="cidade">Cidade / Bairro</label>
+              <input type="text" id="cidade" placeholder="Ex: São José dos Campos — Jardim Satélite" required>
             </div>
 
             <div class="form-group">
@@ -1338,12 +1343,14 @@
       const data = document.getElementById('data').value;
       const convidados = document.getElementById('convidados').value;
       const formato = document.getElementById('formato').value;
+      const cidade = document.getElementById('cidade').value;
       const mensagem = document.getElementById('mensagem').value;
 
       const texto = `Olá! Gostaria de solicitar atendimento:%0A` +
         `*Categoria:* ${servico}%0A` +
         `*Nome:* ${nome}%0A` +
         `*Data:* ${data}%0A` +
+        `*Cidade / Bairro:* ${cidade}%0A` +
         `*Detalhes:* ${convidados}%0A` +
         `*Opção:* ${formato}%0A` +
         `*Observações:* ${mensagem}`;
